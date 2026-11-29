@@ -1,18 +1,62 @@
 {
   "ratings": {
-    "score": 3.6690962,
+    "score": 3.6559768,
     "scoreText": "3,7",
-    "totalRatings": 7345,
-    "totalReviews": 2875,
+    "totalRatings": 7357,
+    "totalReviews": 2876,
     "histogram": {
-      "1": 1883,
+      "1": 1919,
       "2": 256,
       "3": 352,
-      "4": 759,
-      "5": 4089
+      "4": 728,
+      "5": 4095
     }
   },
   "reviews": [
+    {
+      "id": "a1bd1d84-4974-4cc7-aa6c-ff321b86adad",
+      "userName": "Hana Pavlíková",
+      "date": "2026-11-28T09:10:17.962Z",
+      "score": 1,
+      "text": "Tohle je nejhorší aplikace, kterou jsem viděl. motání se v kruhu a automat je opravdu úžasný. Tento program by jsem doporučoval lidem za trest.",
+      "text_normalized": "tohle je nejhorsi aplikace, kterou jsem videl. motani se v kruhu a automat je opravdu uzasny. tento program by jsem doporucoval lidem za trest.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-11-28T15:19:38.830Z",
+      "replyText": "Hezký den, Hano, děkujeme za hodnocení, i když pro nás není pozitivní 🙁 Na vylepšení aplikace stále pracujeme, tak pevně věřím, že se vám do budoucna bude líbit více. Petra",
+      "version": "3.22.0"
+    },
+    {
+      "id": "a5bc881e-ed9b-4e60-9983-e373a3ce66da",
+      "userName": "Jakub Chrudimský",
+      "date": "2026-11-27T20:06:52.746Z",
+      "score": 1,
+      "text": "Po přechodu k Vodafone, vážně přemýšlím zas o odchodu. Nastavit něco u služeb na webu nebo v aplikaci nereálné. Nic nefunguje, ale vyúčtování předpokládám přijde včas...",
+      "text_normalized": "po prechodu k vodafone, vazne premyslim zas o odchodu. nastavit neco u sluzeb na webu nebo v aplikaci nerealne. nic nefunguje, ale vyuctovani predpokladam prijde vcas...",
+      "segments": [
+        "Stabilita",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-11-28T15:18:13.950Z",
+      "replyText": "Hezký den, Jakube, je mi líto, že jste nespokojený 🙁 Pokud potřebujete pomoci s jakoukoliv změnou, napište nám prosím přes zabezpečený formulář https://tam.je/dotaz nebo nám zavolejte na 800 77 00 77. Rádi vám se vším pomůžeme. Petra\n",
+      "version": "3.22.0"
+    },
+    {
+      "id": "9ca4bf84-9ecb-4917-b93a-f86d1ece218b",
+      "userName": "Lukas Groulik",
+      "date": "2026-11-27T18:52:50.416Z",
+      "score": 1,
+      "text": "Každou aktualizaci to zapomene přihlašovací údaje. Dělá si ze mě vývojář legraci? To jako vážně. A navíc nelze použít stejný heslo znovu. Kvůli apce na sledování účtu v telefonu. Absolutně k nahněvání přístup. Mám nervy že snad zítra pojedu do prodejny a přejdu ke konkurenci. Už mě to fakt nebaví. 🤮",
+      "text_normalized": "kazdou aktualizaci to zapomene prihlasovaci udaje. dela si ze me vyvojar legraci? to jako vazne. a navic nelze pouzit stejny heslo znovu. kvuli apce na sledovani uctu v telefonu. absolutne k nahnevani pristup. mam nervy ze snad zitra pojedu do prodejny a prejdu ke konkurenci. uz me to fakt nebavi. 🤮",
+      "segments": [
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-11-27T19:06:29.645Z",
+      "replyText": "Dobrý den, Lukasi,\nje mi líto, že vám aplikace nevyhovuje 🙁 Budeme se snažit, aby se vám aplikace do budoucna líbila více. Katka\n",
+      "version": "3.22.0"
+    },
     {
       "id": "62a5859a-3c56-47a3-89d6-79ef9d43d7ec",
       "userName": "Petr Novák",
@@ -39900,8 +39944,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2719,
-    "extractedAt": "2026-11-28T13:58:41.131Z",
+    "totalReviewsExtracted": 2722,
+    "extractedAt": "2026-11-29T14:00:23.365Z",
     "source": "google-play"
   }
 }
