@@ -1,18 +1,75 @@
 {
   "ratings": {
-    "score": 3.6623378,
+    "score": 3.655022,
     "scoreText": "3,7",
-    "totalRatings": 7365,
-    "totalReviews": 2879,
+    "totalRatings": 7376,
+    "totalReviews": 2890,
     "histogram": {
-      "1": 1912,
-      "2": 254,
-      "3": 349,
-      "4": 732,
-      "5": 4112
+      "1": 1953,
+      "2": 236,
+      "3": 332,
+      "4": 729,
+      "5": 4121
     }
   },
   "reviews": [
+    {
+      "id": "27916e42-fc28-4554-b393-9a4954236d24",
+      "userName": "Ladislava Šlemínová",
+      "date": "2026-11-30T18:01:21.897Z",
+      "score": 5,
+      "text": "v místě, kde bydlím má jedině Vodafon správný signál. Ostatní zařízení se ztrácejí a nejsou zřetelná. Jsem velmi spokojena s komunikací mezi uživatelem a zprostředkovatele služby. \"Neměnila bych.\"",
+      "text_normalized": "v miste, kde bydlim ma jedine vodafon spravny signal. ostatni zarizeni se ztraceji a nejsou zretelna. jsem velmi spokojena s komunikaci mezi uzivatelem a zprostredkovatele sluzby. \"nemenila bych.\"",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-11-30T18:11:03.737Z",
+      "replyText": "Dobrý den, Ladislavo,\nděkujeme za krásné hodnocení 🙂 Máme radost, že vám naše služby vyhovují, a budeme se snažit, aby to tak zůstalo i nadále. Viki",
+      "version": "3.10.0"
+    },
+    {
+      "id": "caca3324-87d4-483c-9647-0ea7cbe69850",
+      "userName": "Růžena Šestáková",
+      "date": "2026-11-30T13:41:01.894Z",
+      "score": 5,
+      "text": "stě úžasný",
+      "text_normalized": "ste uzasny",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-11-30T14:10:21.506Z",
+      "replyText": "Dobrý den, Růženo,\nděkujeme vám za hezké hodnocení 🙂 Jsme moc rádi, že jste s aplikací spokojená. Viki",
+      "version": null
+    },
+    {
+      "id": "cc20bb98-7abf-43e2-ba08-31f9fd67c19a",
+      "userName": "Alena Klimesova",
+      "date": "2026-11-30T09:57:02.966Z",
+      "score": 5,
+      "text": "Dobrý.",
+      "text_normalized": "dobry.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-11-30T10:09:57.265Z",
+      "replyText": "Pěkný den, Aleno,\nděkujeme za vaše hodnocení 🙂 Veronika",
+      "version": "3.21.0"
+    },
+    {
+      "id": "085b6db9-8b72-4ab0-a924-55f68be85fcb",
+      "userName": "Jiří Blahovec",
+      "date": "2026-11-29T19:24:20.100Z",
+      "score": 1,
+      "text": "Může mi někdo z Vodafonu vysvětlit proč jejich aplikace není schopná si pamatovat přihlašovací údaje a zůstat přihlášená? Je to tak těžké tam tuhle funkci přidat nebo opravit? Na zákaznících se rejžujou prachy ale aby zajistili aplikaci, která nebude pít krev pokaždé když ji chci otevřít, to ne. Kdyby se zaplatil pořádný programátor tak by pak hlavouni neměli na drbátko ze slonoviny a jachtu co nutně potřebujou mít vystavenou na zahradě luxusní vily a k snídani zlato na chlebu.",
+      "text_normalized": "muze mi nekdo z vodafonu vysvetlit proc jejich aplikace neni schopna si pamatovat prihlasovaci udaje a zustat prihlasena? je to tak tezke tam tuhle funkci pridat nebo opravit? na zakaznicich se rejzujou prachy ale aby zajistili aplikaci, ktera nebude pit krev pokazde kdyz ji chci otevrit, to ne. kdyby se zaplatil poradny programator tak by pak hlavouni nemeli na drbatko ze slonoviny a jachtu co nutne potrebujou mit vystavenou na zahrade luxusni vily a k snidani zlato na chlebu.",
+      "segments": [
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-11-30T06:23:39.474Z",
+      "replyText": "Pěkný den, Jiří,\nomlouvám se, pokud vás aplikace po aktualizaci odhlašuje. Chápu, že je nepříjemné přihlašovat se opakovaně, když chcete aplikaci rychle použít. Na odstranění podobných situací průběžně pracujeme a věřím, že se nám je podaří vyřešit v některé z dalších aktualizací. Veronika",
+      "version": "3.22.0"
+    },
     {
       "id": "2a71e826-ba60-4391-b05a-04d0dd024ba4",
       "userName": "kaapa",
@@ -39959,8 +40016,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2723,
-    "extractedAt": "2026-11-30T16:41:28.364Z",
+    "totalReviewsExtracted": 2727,
+    "extractedAt": "2026-12-01T23:36:18.410Z",
     "source": "google-play"
   }
 }
