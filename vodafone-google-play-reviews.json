@@ -1,18 +1,46 @@
 {
   "ratings": {
-    "score": 3.6411,
+    "score": 3.643777,
     "scoreText": "3,6",
-    "totalRatings": 7395,
-    "totalReviews": 2891,
+    "totalRatings": 7403,
+    "totalReviews": 2892,
     "histogram": {
-      "1": 2000,
-      "2": 234,
-      "3": 320,
-      "4": 695,
-      "5": 4141
+      "1": 1979,
+      "2": 253,
+      "3": 328,
+      "4": 698,
+      "5": 4140
     }
   },
   "reviews": [
+    {
+      "id": "195d9cbb-1309-489d-bfa7-9be900fc3f8e",
+      "userName": "Jan Štol",
+      "date": "2026-12-02T15:22:49.236Z",
+      "score": 5,
+      "text": "Se službami aplikace jsem spokojen 👍",
+      "text_normalized": "se sluzbami aplikace jsem spokojen 👍",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-02T16:02:54.312Z",
+      "replyText": "Hezký den, Jane,\ntěší nás, že jste s aplikací spokojený 🙂 Děkujeme za vaše hodnocení 🙂 Martina",
+      "version": "3.22.0"
+    },
+    {
+      "id": "032983c6-0299-4cb4-ad63-5f04b0596387",
+      "userName": "Julie Mazurková",
+      "date": "2026-12-02T05:02:00.231Z",
+      "score": 3,
+      "text": "Uvítala bych, kdybyste ve vyúčtování uváděli data období!",
+      "text_normalized": "uvitala bych, kdybyste ve vyuctovani uvadeli data obdobi!",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-02T06:41:33.609Z",
+      "replyText": "Dobrý den, Julie,\nve Vyúčtování je termín zúčtovacího období uvedený ihned na první stránce. Pokud máte na mysli něco jiného, budeme rádi, když nám to upřesníte například přes https://tam.je/dotaz, abychom to mohli prověřit konkrétněji 🙂 Lucie",
+      "version": "3.22.0"
+    },
     {
       "id": "63996e5b-6264-4918-8284-cb99f3b282b7",
       "userName": "Couf Ji",
@@ -40151,8 +40179,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2736,
-    "extractedAt": "2026-12-03T04:43:16.337Z",
+    "totalReviewsExtracted": 2738,
+    "extractedAt": "2026-12-04T05:47:55.786Z",
     "source": "google-play"
   }
 }

@@ -1,18 +1,153 @@
 {
   "ratings": {
-    "score": 3.655022,
-    "scoreText": "3,7",
-    "totalRatings": 7376,
-    "totalReviews": 2890,
+    "score": 3.6411,
+    "scoreText": "3,6",
+    "totalRatings": 7395,
+    "totalReviews": 2891,
     "histogram": {
-      "1": 1953,
-      "2": 236,
-      "3": 332,
-      "4": 729,
-      "5": 4121
+      "1": 2000,
+      "2": 234,
+      "3": 320,
+      "4": 695,
+      "5": 4141
     }
   },
   "reviews": [
+    {
+      "id": "63996e5b-6264-4918-8284-cb99f3b282b7",
+      "userName": "Couf Ji",
+      "date": "2026-12-01T23:35:44.328Z",
+      "score": 1,
+      "text": "Přihlásím se, uložím údaje, abych jako h... nemusel neustále vyťukávat ty údaje (od toho ta možnost vůbec je, ne?), aplikace po pár dnech vyžaduje znovu údaje. A pak znovu, a znovu.. tedy v případě, že vůbec funguje \"Neomezený tarif\" a aplikaci spustím. Nedej bože se v aplikaci prokliknu na přesměrování na web, například při aktivaci Disney+, kdy jsem se musel minimálně znovu 2x přihlásit aby celý proces spadl při aktivaci. Taky mé zaráží, jak dlouho se některé části aplikace načítají.",
+      "text_normalized": "prihlasim se, ulozim udaje, abych jako h... nemusel neustale vytukavat ty udaje (od toho ta moznost vubec je, ne?), aplikace po par dnech vyzaduje znovu udaje. a pak znovu, a znovu.. tedy v pripade, ze vubec funguje \"neomezeny tarif\" a aplikaci spustim. nedej boze se v aplikaci prokliknu na presmerovani na web, napriklad pri aktivaci disney+, kdy jsem se musel minimalne znovu 2x prihlasit aby cely proces spadl pri aktivaci. taky me zarazi, jak dlouho se nektere casti aplikace nacitaji.",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-02T06:50:11.536Z",
+      "replyText": "Dobrý den, děkujeme za vaši zpětnou vazbu. Aplikaci Můj Vodafone+ průběžně vyvíjíme a pracujeme na zlepšování její stability i uživatelského komfortu. Mrzí nás, že vaše zkušenost nebyla podle očekávání. Věříme, že s dalšími aktualizacemi pro vás bude používání aplikace spolehlivější a pohodlnější. Viki",
+      "version": "3.22.0"
+    },
+    {
+      "id": "030e24b1-856f-427b-9721-a24c02cd4a53",
+      "userName": "Kubajs Poseidon",
+      "date": "2026-12-01T18:23:32.776Z",
+      "score": 1,
+      "text": "skoro po roce nová recenze. aplikace STÁLE příliš pomalá v podstatě se mi ani neukáže žádná stránka. nelze ani zadat žádný požadavek, nebo zjistit stav kreditu či spotřebovaných dat. přes rok nejhorší aplikace kterou znám. naprostý amatérismus. když jsem v aplikaci tak službu nedostanu, akorát mi to spotřebovává data za nic Hnus. samozřejmě že opakované instalace proběhly. prostě jediná app která v podstatě nefunguje. chce to schopnější programátory.",
+      "text_normalized": "skoro po roce nova recenze. aplikace stale prilis pomala v podstate se mi ani neukaze zadna stranka. nelze ani zadat zadny pozadavek, nebo zjistit stav kreditu ci spotrebovanych dat. pres rok nejhorsi aplikace kterou znam. naprosty amaterismus. kdyz jsem v aplikaci tak sluzbu nedostanu, akorat mi to spotrebovava data za nic hnus. samozrejme ze opakovane instalace probehly. proste jedina app ktera v podstate nefunguje. chce to schopnejsi programatory.",
+      "segments": [
+        "Vykonnost",
+        "Stabilita",
+        "Obmezene_funkce",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-01T18:13:44.791Z",
+      "replyText": "Dobrý den, Kubajsi,\nzkuste prosím aplikaci odinstalovat a znovu stáhnout. Kdyby to nepomohlo, zavolejte nám prosím na 800 77 00 77 nebo napište přes https://tam.je/dotaz, rádi to prověříme na základě konkrétního příkladu. Martina\n",
+      "version": "3.22.0"
+    },
+    {
+      "id": "d9c94b49-fd9b-4ddc-8117-0257d346e1f1",
+      "userName": "Lukas B",
+      "date": "2026-12-01T17:45:13.690Z",
+      "score": 1,
+      "text": "Appka zase nefunguje. Pak se nedivte že vám nepřijde platba za služby. Instalovat opakovaně nemá cenu.",
+      "text_normalized": "appka zase nefunguje. pak se nedivte ze vam neprijde platba za sluzby. instalovat opakovane nema cenu.",
+      "segments": [
+        "Stabilita",
+        "Platba_a_vyuctovani",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-01T18:14:29.701Z",
+      "replyText": "Dobrý den, Lukasi,\npokud vám aplikace nefunguje ani po přeinstalování, zavolejte nám prosím na 800 77 00 77 nebo napište přes https://tam.je/dotaz, rádi to prověříme. Martina",
+      "version": "3.22.0"
+    },
+    {
+      "id": "0794e994-3a62-45d8-96ca-6d9a6ab71d42",
+      "userName": "David Balaš",
+      "date": "2026-12-01T17:44:19.491Z",
+      "score": 1,
+      "text": "Vic vydrbanou aplikaci jsem neviděl nic nenajede max ajeje všechno trvá katastrofa kdyby šlo dát minusove hvězdičky jsou tam",
+      "text_normalized": "vic vydrbanou aplikaci jsem nevidel nic nenajede max ajeje vsechno trva katastrofa kdyby slo dat minusove hvezdicky jsou tam",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-01T18:15:17.505Z",
+      "replyText": "Dobrý den, Davide,\nje mi líto, že vám aplikace nevyhovuje 🙁 Na jejím dalším vývoji a úpravách pracujeme, tak třeba s ní budete časem spokojenější. Martina",
+      "version": "3.22.0"
+    },
+    {
+      "id": "0892f8d6-adc0-4717-9a49-b10866e3c00e",
+      "userName": "Jakub Toman",
+      "date": "2026-12-01T17:16:00.270Z",
+      "score": 1,
+      "text": "Aplikace funguje pouze první středy v měsíci za předpokladu že je zároveň úplněk a jsou vhodné povětrnostní podmínky.",
+      "text_normalized": "aplikace funguje pouze prvni stredy v mesici za predpokladu ze je zaroven uplnek a jsou vhodne povetrnostni podminky.",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-01T17:53:15.393Z",
+      "replyText": "Pěkný den, Jakube,\nza potíže se vám velmi omlouvám, měli jsme nyní výpadek na síti 🙁 Telefon prosím restartujte. Veronika",
+      "version": "3.22.0"
+    },
+    {
+      "id": "bc81f71a-0990-4ef5-a304-c0c822638143",
+      "userName": "Jiřina Pyšková",
+      "date": "2026-12-01T12:45:59.595Z",
+      "score": 5,
+      "text": "spokojenost",
+      "text_normalized": "spokojenost",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-01T13:19:02.362Z",
+      "replyText": "Pěkný den, Jiřino,\nto nás moc těší a děkujeme za zpětnou vazbu a hodnocení 🙂 Veronika",
+      "version": null
+    },
+    {
+      "id": "623ce860-5909-43ed-a96a-58e7398e6203",
+      "userName": "GipsySkupina Ero",
+      "date": "2026-12-01T11:17:36.785Z",
+      "score": 5,
+      "text": "ok",
+      "text_normalized": "ok",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-01T11:43:03.140Z",
+      "replyText": "Hezký den, děkujeme za hodnocení 🙂 Těší nás, že se vám aplikace líbí 🙂 Petra",
+      "version": "3.22.0"
+    },
+    {
+      "id": "acebaed6-48a9-43fa-9a86-5b9b362df111",
+      "userName": "Breorn Breorn",
+      "date": "2026-12-01T09:02:29.361Z",
+      "score": 1,
+      "text": "Do aplikace se nedá již nějakou dobu přihlásit. Píše jen chybu, že se něco nepovedlo. Po reinstalaci se jen animuje logo Vodafonu. Když ji ukončím a pustím znovu, je nepřihlášená. Při pokusu o přihlášení se zase objeví zmíněná chyba. Aplikace je postupem času horší a horší. Obecně jsou služby horší. Mám sto chutí už odejít pryč. Možná méně propagace LGBT a více se statat o své zákazníky a prodávané produkty.",
+      "text_normalized": "do aplikace se neda jiz nejakou dobu prihlasit. pise jen chybu, ze se neco nepovedlo. po reinstalaci se jen animuje logo vodafonu. kdyz ji ukoncim a pustim znovu, je neprihlasena. pri pokusu o prihlaseni se zase objevi zminena chyba. aplikace je postupem casu horsi a horsi. obecne jsou sluzby horsi. mam sto chuti uz odejit pryc. mozna mene propagace lgbt a vice se statat o sve zakazniky a prodavane produkty.",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-01T09:13:24.495Z",
+      "replyText": "Dobrý den, Breorn,\nplošné potíže s přihlášením neevidujeme. Zkuste prosím aplikaci odinstalovat a znovu stáhnout. Kdyby to nepomohlo, zavolejte nám na 800 77 00 77 nebo napište přes https://tam.je/dotaz, rádi to prověříme na základě konkrétního příkladu. Martina\n",
+      "version": "3.22.0"
+    },
+    {
+      "id": "346edbcb-61da-4cde-b75d-67628f935e11",
+      "userName": "Mazal Tof",
+      "date": "2026-12-01T08:23:54.734Z",
+      "score": 1,
+      "text": "katastrofa. Aplikace jak z 2000 roku.Nemate peníze zaplatit za testování toho produktu? Spousta reklamy.",
+      "text_normalized": "katastrofa. aplikace jak z 2000 roku.nemate penize zaplatit za testovani toho produktu? spousta reklamy.",
+      "segments": [
+        "Platba_a_vyuctovani"
+      ],
+      "replyDate": "2026-12-01T08:43:46.920Z",
+      "replyText": "Dobrý den, Mazal Tof,\nje mi líto, že vám aplikace nevyhovuje 🙁 Pokud vám pro nás máte zpětnou vazbu k nějaké konkrétní sekci nebo položce, dejte nám prosím vědět přes https://tam.je/dotaz. Martina\n",
+      "version": null
+    },
     {
       "id": "27916e42-fc28-4554-b393-9a4954236d24",
       "userName": "Ladislava Šlemínová",
@@ -40016,8 +40151,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2727,
-    "extractedAt": "2026-12-01T23:36:18.410Z",
+    "totalReviewsExtracted": 2736,
+    "extractedAt": "2026-12-03T04:43:16.337Z",
     "source": "google-play"
   }
 }
