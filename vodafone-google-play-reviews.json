@@ -1,18 +1,60 @@
 {
   "ratings": {
-    "score": 3.643777,
-    "scoreText": "3,6",
-    "totalRatings": 7403,
-    "totalReviews": 2892,
+    "score": 3.6638055,
+    "scoreText": "3,7",
+    "totalRatings": 7424,
+    "totalReviews": 2894,
     "histogram": {
-      "1": 1979,
-      "2": 253,
+      "1": 1953,
+      "2": 254,
       "3": 328,
-      "4": 698,
-      "5": 4140
+      "4": 679,
+      "5": 4205
     }
   },
   "reviews": [
+    {
+      "id": "7024ae00-a8f4-4a8f-a984-9301b49430ad",
+      "userName": "Jaroslav Kowalewski",
+      "date": "2026-12-04T08:16:16.651Z",
+      "score": 1,
+      "text": "Katastrofa, jen přihlášení do appky je záležitost minimálně na hodinu.",
+      "text_normalized": "katastrofa, jen prihlaseni do appky je zalezitost minimalne na hodinu.",
+      "segments": [
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-04T08:55:30.142Z",
+      "replyText": "Dobrý den, Jaroslave,\nje mi líto, že máte takovou zkušenost 🙁 Pokud aplikace nefunguje správně a přihlášení trvá dlouho, zkuste ji odinstalovat a znovu stáhnout. Kdyby to nepomohlo, napište nám na https://tam.je/google a vyřešíme to 🙂 Katka",
+      "version": "3.21.1"
+    },
+    {
+      "id": "404949f4-533b-4913-9135-d80f75357005",
+      "userName": "Jarynek78",
+      "date": "2026-12-03T18:31:22.302Z",
+      "score": 5,
+      "text": "Neměnil bych nic. Za těch 25 let, co jsem u vás, jste se vypracovali v dokonalou značku. Děkuji vám za to.",
+      "text_normalized": "nemenil bych nic. za tech 25 let, co jsem u vas, jste se vypracovali v dokonalou znacku. dekuji vam za to.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-03T18:52:42.243Z",
+      "replyText": "Hezký den, Jarynku, děkujeme za vaše milé hodnocení 🙂 Těší nás, že jste s našimi službami spokojený 🙂 Petra",
+      "version": "3.22.0"
+    },
+    {
+      "id": "6a25c84f-bdf0-4240-a68d-d3e32de76748",
+      "userName": "Martin Novosad",
+      "date": "2026-12-03T09:19:48.989Z",
+      "score": 1,
+      "text": "neskutečně pomalá aplikace, která neustále chce povolování cookies, i když jste je už třeba 10x povolili. ve skutečnosti je úplně k ničemu",
+      "text_normalized": "neskutecne pomala aplikace, ktera neustale chce povolovani cookies, i kdyz jste je uz treba 10x povolili. ve skutecnosti je uplne k nicemu",
+      "segments": [
+        "Vykonnost"
+      ],
+      "replyDate": "2026-12-03T09:52:39.739Z",
+      "replyText": "Pěkný den, Martine,\nděkujeme za zpětnou vazbu. Pokud i po odsouhlasení při každém přihlášení je potřeba je znovu potvrdit, ozvěte se nám prosím přes https://tam.je/dotaz. Veronika",
+      "version": "3.22.0"
+    },
     {
       "id": "195d9cbb-1309-489d-bfa7-9be900fc3f8e",
       "userName": "Jan Štol",
@@ -40179,8 +40221,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2738,
-    "extractedAt": "2026-12-04T05:47:55.786Z",
+    "totalReviewsExtracted": 2741,
+    "extractedAt": "2026-12-05T14:05:27.580Z",
     "source": "google-play"
   }
 }
