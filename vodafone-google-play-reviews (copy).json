@@ -1,18 +1,50 @@
 {
   "ratings": {
-    "score": 3.6638055,
+    "score": 3.6546762,
     "scoreText": "3,7",
-    "totalRatings": 7424,
+    "totalRatings": 7436,
     "totalReviews": 2894,
     "histogram": {
-      "1": 1953,
-      "2": 254,
-      "3": 328,
-      "4": 679,
-      "5": 4205
+      "1": 1978,
+      "2": 256,
+      "3": 331,
+      "4": 652,
+      "5": 4215
     }
   },
   "reviews": [
+    {
+      "id": "947fc8ea-21c7-41b1-856b-5dc4cb2384b6",
+      "userName": "Václav",
+      "date": "2026-12-05T09:03:10.957Z",
+      "score": 1,
+      "text": "sami o sobě my zvyšují rychlost internetu a samozřejmě i cenu problém je ten že rychlost je 200 MB místo slíbený 1000MB tak že platím přes 600 Kč za 200MB. už jsem dal výpověď a zařídil si internetu. 500MB za 250 Kč. vodafone už nikdy.",
+      "text_normalized": "sami o sobe my zvysuji rychlost internetu a samozrejme i cenu problem je ten ze rychlost je 200 mb misto slibeny 1000mb tak ze platim pres 600 kc za 200mb. uz jsem dal vypoved a zaridil si internetu. 500mb za 250 kc. vodafone uz nikdy.",
+      "segments": [
+        "Vykonnost",
+        "Stabilita"
+      ],
+      "replyDate": "2026-12-05T09:33:01.200Z",
+      "replyText": "Hezký den, Václave, mrzí, že jste nebyl s našimi službami spokojený 🙁 Petra",
+      "version": "3.22.1"
+    },
+    {
+      "id": "a79c0a5c-767d-4b0d-afba-ab0de0d84408",
+      "userName": "Jindra Suchý",
+      "date": "2026-12-04T17:19:46.384Z",
+      "score": 1,
+      "text": "Za mě naprosto zbytečná aplikace, co každou chvíli musím aktualizovat. Kdykoliv dám uložení údajů pro rychlejší přihlašování, tak se to při dalším přihlášení smaže a musím se přihlašovat znovu. Dosti často se mi stává, že zamrzne. Stará aplikace byla dobrá a fungovala bez větších závad, ale co mám tuhle novou, tak jsou s tím jen samé problémy. Není ani nikterak moc přehledná a zbytečně dlouho ji trvá všechno zpracovat.",
+      "text_normalized": "za me naprosto zbytecna aplikace, co kazdou chvili musim aktualizovat. kdykoliv dam ulozeni udaju pro rychlejsi prihlasovani, tak se to pri dalsim prihlaseni smaze a musim se prihlasovat znovu. dosti casto se mi stava, ze zamrzne. stara aplikace byla dobra a fungovala bez vetsich zavad, ale co mam tuhle novou, tak jsou s tim jen same problemy. neni ani nikterak moc prehledna a zbytecne dlouho ji trva vsechno zpracovat.",
+      "segments": [
+        "UI",
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-04T17:25:14.823Z",
+      "replyText": "Pěkný den, Jindro,\ntakové potíže mě mrzí 🙁 Rádi se na to podíváme konkrétněji, když nám napíšete podrobnosti přes https://tam.je/dotaz, abychom vám mohli pomoct. Lucie",
+      "version": "3.22.1"
+    },
     {
       "id": "7024ae00-a8f4-4a8f-a984-9301b49430ad",
       "userName": "Jaroslav Kowalewski",
@@ -40221,8 +40253,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2741,
-    "extractedAt": "2026-12-05T14:05:27.580Z",
+    "totalReviewsExtracted": 2743,
+    "extractedAt": "2026-12-06T14:15:36.629Z",
     "source": "google-play"
   }
 }

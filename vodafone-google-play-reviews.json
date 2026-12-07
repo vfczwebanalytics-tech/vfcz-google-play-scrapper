@@ -1,18 +1,32 @@
 {
   "ratings": {
-    "score": 3.6546762,
+    "score": 3.6566525,
     "scoreText": "3,7",
-    "totalRatings": 7436,
-    "totalReviews": 2894,
+    "totalRatings": 7439,
+    "totalReviews": 2901,
     "histogram": {
-      "1": 1978,
-      "2": 256,
-      "3": 331,
-      "4": 652,
-      "5": 4215
+      "1": 1979,
+      "2": 255,
+      "3": 329,
+      "4": 649,
+      "5": 4224
     }
   },
   "reviews": [
+    {
+      "id": "7810b0b3-106e-4ebc-947c-b4fc4b5c1b26",
+      "userName": "Marek Kužílek",
+      "date": "2026-12-05T15:38:47.599Z",
+      "score": 1,
+      "text": "Nejede uz 20 dni stale. Pise musite byt pripojeni na wifi nebo data. Ale vse ostatní mi jede",
+      "text_normalized": "nejede uz 20 dni stale. pise musite byt pripojeni na wifi nebo data. ale vse ostatni mi jede",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-05T16:02:36.952Z",
+      "replyText": "Hezký den, Marku, aplikace potřebuje pro své fungování připojení k internetu, protože načítá aktuální údaje o službách a dalších informacích přímo z Vodafone systémů. Jestli připojený jste, zkuste aplikaci přeinstalovat. Pokud by to nepomohlo, napište nám přes https://tam.je/dotaz. Prověříme to. Petra\n",
+      "version": "3.22.1"
+    },
     {
       "id": "947fc8ea-21c7-41b1-856b-5dc4cb2384b6",
       "userName": "Václav",
@@ -40253,8 +40267,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2743,
-    "extractedAt": "2026-12-06T14:15:36.629Z",
+    "totalReviewsExtracted": 2744,
+    "extractedAt": "2026-12-07T16:45:21.024Z",
     "source": "google-play"
   }
 }
