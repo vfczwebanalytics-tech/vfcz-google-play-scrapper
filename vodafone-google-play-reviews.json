@@ -1,18 +1,105 @@
 {
   "ratings": {
-    "score": 3.6566525,
+    "score": 3.6633239,
     "scoreText": "3,7",
-    "totalRatings": 7439,
-    "totalReviews": 2901,
+    "totalRatings": 7453,
+    "totalReviews": 2905,
     "histogram": {
-      "1": 1979,
+      "1": 1974,
       "2": 255,
-      "3": 329,
-      "4": 649,
-      "5": 4224
+      "3": 330,
+      "4": 629,
+      "5": 4259
     }
   },
   "reviews": [
+    {
+      "id": "58f43990-e60d-4f95-8243-b522c05debf3",
+      "userName": "Zdena Vitova",
+      "date": "2026-12-07T16:21:35.422Z",
+      "score": 5,
+      "text": "Jsem s ním velice spokojená 👍",
+      "text_normalized": "jsem s nim velice spokojena 👍",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-07T16:37:25.937Z",
+      "replyText": "Pěkný den, Zdeno,\nto nás moc těší 🙂 Děkujeme za vaše hodnocení 🙂 Martina",
+      "version": null
+    },
+    {
+      "id": "1ac26404-1327-457a-a28b-1b482b9abb47",
+      "userName": "Paul",
+      "date": "2026-12-07T15:57:54.823Z",
+      "score": 5,
+      "text": "Vodafone je asi nejlepší co jsem poznal mam vodafone uz 16 let,a jsem spokojený zatim teda!👌👍prostě OK",
+      "text_normalized": "vodafone je asi nejlepsi co jsem poznal mam vodafone uz 16 let,a jsem spokojeny zatim teda!👌👍proste ok",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-07T16:05:42.131Z",
+      "replyText": "Hezký den, Paule,\njsme moc rádi, že jste spokojený, a děkujeme, že jste s námi už tolik let 🙂 Martina",
+      "version": "3.22.1"
+    },
+    {
+      "id": "335545cc-8ef3-421a-8995-0f11eb9263e2",
+      "userName": "Jaromira Fajtova",
+      "date": "2026-12-07T11:19:37.877Z",
+      "score": 1,
+      "text": "stránka se načítá a načítá.....hrůza",
+      "text_normalized": "stranka se nacita a nacita.....hruza",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-07T11:36:21.143Z",
+      "replyText": "Pěkný den, Jaromiro,\nje mi líto, pokud máte nějaké potíže 🙁 Zkuste prosím aplikaci přeinstalovat. Pokud by to nepomohlo, napište nám podrobnosti přes https://tam.je/dotaz, rádi se na to podíváme. Lucie",
+      "version": "3.22.1"
+    },
+    {
+      "id": "19ecfc48-b592-45d1-a2f9-4e347a536216",
+      "userName": "Milan Beneš",
+      "date": "2026-12-07T09:23:50.183Z",
+      "score": 4,
+      "text": "Dobrá aplikace.",
+      "text_normalized": "dobra aplikace.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-07T09:35:37.748Z",
+      "replyText": "Pěkný den, Milane,\nděkujeme vám za hodnocení aplikace. Jsem ráda, pokud se vám líbí 🙂 Lucie",
+      "version": null
+    },
+    {
+      "id": "38690966-ba7b-4f51-8125-c55517da51fe",
+      "userName": "Tomáš Salač",
+      "date": "2026-12-07T08:43:33.483Z",
+      "score": 2,
+      "text": "pořád tam něco nefunguje a ten tobi by neporadil ani jinému AI.",
+      "text_normalized": "porad tam neco nefunguje a ten tobi by neporadil ani jinemu ai.",
+      "segments": [
+        "Stabilita",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-07T09:08:27.235Z",
+      "replyText": "Pěkný den, Tomáši,\nje mi líto, pokud vám aplikace nefunguje správně 🙁 Rádi se na to podíváme konkrétněji, když nám napíšete podrobnosti přes https://tam.je/dotaz. Lucie",
+      "version": "3.22.1"
+    },
+    {
+      "id": "65eb1355-d4cb-4555-ae6a-054a2167edf7",
+      "userName": "Luboš Nováček",
+      "date": "2026-12-06T18:57:00.869Z",
+      "score": 1,
+      "text": "Tak opět další vynucená aktualizace aplikace. To, že mě to odhlásí, to bych ještě přežil, ale to, že se nemůžu přihlásit je jiná. Už jsem si všiml, že kvalita vašich služeb je na bodu mrazu, ačkoliv každou chvíli zvyšujete ceny. Ale to, že opět vydáte nefunkční aktualizaci, už hraničí s lemlovstvím........",
+      "text_normalized": "tak opet dalsi vynucena aktualizace aplikace. to, ze me to odhlasi, to bych jeste prezil, ale to, ze se nemuzu prihlasit je jina. uz jsem si vsiml, ze kvalita vasich sluzeb je na bodu mrazu, ackoliv kazdou chvili zvysujete ceny. ale to, ze opet vydate nefunkcni aktualizaci, uz hranici s lemlovstvim........",
+      "segments": [
+        "Prihlaseni",
+        "Obmezene_funkce",
+        "Cena"
+      ],
+      "replyDate": "2026-12-07T06:27:38.369Z",
+      "replyText": "Dobrý den, Luboši,\nje mi líto, pokud máte potíže s přihlášením 🙁 Rádi se na to podíváme konkrétněji, když nám napíšete podrobnosti přes https://tam.je/dotaz. Lucie",
+      "version": "3.22.1"
+    },
     {
       "id": "7810b0b3-106e-4ebc-947c-b4fc4b5c1b26",
       "userName": "Marek Kužílek",
@@ -40267,8 +40354,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2744,
-    "extractedAt": "2026-12-07T16:45:21.024Z",
+    "totalReviewsExtracted": 2750,
+    "extractedAt": "2026-12-08T16:25:10.771Z",
     "source": "google-play"
   }
 }
