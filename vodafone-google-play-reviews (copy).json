@@ -1,18 +1,64 @@
 {
   "ratings": {
-    "score": 3.6633239,
-    "scoreText": "3,7",
-    "totalRatings": 7453,
-    "totalReviews": 2905,
+    "score": 3.6470587,
+    "scoreText": "3,6",
+    "totalRatings": 7463,
+    "totalReviews": 2906,
     "histogram": {
-      "1": 1974,
-      "2": 255,
-      "3": 330,
-      "4": 629,
-      "5": 4259
+      "1": 2001,
+      "2": 256,
+      "3": 342,
+      "4": 631,
+      "5": 4228
     }
   },
   "reviews": [
+    {
+      "id": "b70ec87e-1f91-4424-b154-1bd3a9e12014",
+      "userName": "Tomáš Resler",
+      "date": "2026-12-08T12:52:53.479Z",
+      "score": 1,
+      "text": "Na Google Pixel 6 vůbec nefunguje, stále se jen točí startovací logo, ale aplikace se nenačte. Nepomůže ani restart aplikace či telefonu. Po vymazání paměti aplikace se nakonec načte, ale za nic na světě se nelze přihlásit.",
+      "text_normalized": "na google pixel 6 vubec nefunguje, stale se jen toci startovaci logo, ale aplikace se nenacte. nepomuze ani restart aplikace ci telefonu. po vymazani pameti aplikace se nakonec nacte, ale za nic na svete se nelze prihlasit.",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-08T13:38:56.595Z",
+      "replyText": "Hezký den, Tomáši,\nto je nepříjemné 🙁 Pokud situace přetrvává, napište nám prosím na aplikace@vodafone.cz a my se s vámi na ty potíže podíváme. Katka",
+      "version": "3.22.1"
+    },
+    {
+      "id": "82ef1412-a424-4559-8e2f-c979848d3a68",
+      "userName": "Miroslav Matušek",
+      "date": "2026-12-08T09:16:25.599Z",
+      "score": 5,
+      "text": "Vše v pořádku. Aplikace je OK.",
+      "text_normalized": "vse v poradku. aplikace je ok.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-08T09:40:12.371Z",
+      "replyText": "Hezký den, Miroslave,\njsme rádi, že se vám aplikace líbí 🙂 Děkujeme za kladné hodnocení. Zuzana",
+      "version": "3.22.1"
+    },
+    {
+      "id": "f19c934d-ebb6-43cb-9db8-a8545a7f44a4",
+      "userName": "Uživatel Googlu",
+      "date": "2026-12-08T07:28:37.330Z",
+      "score": 3,
+      "text": "problémy s přihlášením",
+      "text_normalized": "problemy s prihlasenim",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-08T08:10:23.489Z",
+      "replyText": "Hezký den,\nje mi líto, že máte potíže s přihlášením do aplikace 🙁 Zkuste ji v tomto případě přeinstalovat, věřím, že to bude v pořádku. Pokud by potíže trvaly, zavolejte nám na linku *77 a kolegové to s vámi prověří. Zuzana",
+      "version": "3.22.1"
+    },
     {
       "id": "58f43990-e60d-4f95-8243-b522c05debf3",
       "userName": "Zdena Vitova",
@@ -40354,8 +40400,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2750,
-    "extractedAt": "2026-12-08T16:25:10.771Z",
+    "totalReviewsExtracted": 2753,
+    "extractedAt": "2026-12-09T18:44:55.311Z",
     "source": "google-play"
   }
 }

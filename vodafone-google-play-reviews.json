@@ -1,18 +1,62 @@
 {
   "ratings": {
-    "score": 3.6470587,
+    "score": 3.642553,
     "scoreText": "3,6",
-    "totalRatings": 7463,
-    "totalReviews": 2906,
+    "totalRatings": 7472,
+    "totalReviews": 2910,
     "histogram": {
-      "1": 2001,
-      "2": 256,
-      "3": 342,
-      "4": 631,
-      "5": 4228
+      "1": 2013,
+      "2": 254,
+      "3": 339,
+      "4": 646,
+      "5": 4217
     }
   },
   "reviews": [
+    {
+      "id": "bfe36490-b9fe-4f4e-9880-5efed1853eeb",
+      "userName": "Pavla Prskavcová",
+      "date": "2026-12-09T11:27:34.954Z",
+      "score": 1,
+      "text": "tahle aplikace doslova nikdy nefungovala. nebo ano ale tak 5 minut potom co jste ji odninstalovali a nainstalovali znovu. delat tohle pokaždé kdyz ji potřebujete je zábavné. To ze si Vodafone absolutně neváží dlouhodobých stávajících zákazníků je vec druhá, která se aplikace netýká.",
+      "text_normalized": "tahle aplikace doslova nikdy nefungovala. nebo ano ale tak 5 minut potom co jste ji odninstalovali a nainstalovali znovu. delat tohle pokazde kdyz ji potrebujete je zabavne. to ze si vodafone absolutne nevazi dlouhodobych stavajicich zakazniku je vec druha, ktera se aplikace netyka.",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-09T11:51:59.499Z",
+      "replyText": "Hezký den, Pavlo,\nje mi líto, že nejste s aplikací spokojená 🙁 Zavolejte nám na linku *77 a nebo nám napište přes zabezpečený formulář https://tam.je/dotaz a situaci společně prověříme. Zuzana",
+      "version": "3.22.1"
+    },
+    {
+      "id": "691640e8-8fbf-44e8-b482-eefffcd84f36",
+      "userName": "Vladimír Hořava",
+      "date": "2026-12-09T10:57:45.670Z",
+      "score": 1,
+      "text": "Hrozná aplikace, nekvalitní TV, arogantní operátor s kterým řešen problém, špatně pokrytí signálem. Ano, na linku jsem volal a tam narazil na arogantního operátora.",
+      "text_normalized": "hrozna aplikace, nekvalitni tv, arogantni operator s kterym resen problem, spatne pokryti signalem. ano, na linku jsem volal a tam narazil na arogantniho operatora.",
+      "segments": [
+        "Stabilita",
+        "Zakaznicka_podpora"
+      ],
+      "replyDate": "2026-12-08T09:39:48.411Z",
+      "replyText": "Hezký den, Vladimíre,\nje mi moc líto, že máte potíže 🙁 Na toto se budeme potřebovat podívat konkrétně, můžete nám zavolat na linku 800 77 00 77 a nebo nám napište přes zabezpečený formulář https://tam.je/dotaz, kolegové to s vámi prověří. Zuzana\n",
+      "version": "3.22.1"
+    },
+    {
+      "id": "40f082ac-e9dd-400d-b867-141e07033fe9",
+      "userName": "ILIJA NEMEC",
+      "date": "2026-12-09T09:18:43.747Z",
+      "score": 5,
+      "text": "Pěkná a přehledná aplikace. Podrobný přehled o všech číslech a službách. Aplikace funguje výborně. Spokojenost.",
+      "text_normalized": "pekna a prehledna aplikace. podrobny prehled o vsech cislech a sluzbach. aplikace funguje vyborne. spokojenost.",
+      "segments": [
+        "UI",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-09T09:43:24.901Z",
+      "replyText": "Pěkný den, Ilijo,\nto nás moc těší a děkujeme za zpětnou vazbu 🙂 Veronika",
+      "version": "3.22.1"
+    },
     {
       "id": "b70ec87e-1f91-4424-b154-1bd3a9e12014",
       "userName": "Tomáš Resler",
@@ -40400,8 +40444,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2753,
-    "extractedAt": "2026-12-09T18:44:55.311Z",
+    "totalReviewsExtracted": 2756,
+    "extractedAt": "2026-12-10T20:40:33.716Z",
     "source": "google-play"
   }
 }
