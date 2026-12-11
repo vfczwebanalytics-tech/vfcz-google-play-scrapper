@@ -1,18 +1,106 @@
 {
   "ratings": {
-    "score": 3.642553,
+    "score": 3.628734,
     "scoreText": "3,6",
-    "totalRatings": 7472,
-    "totalReviews": 2910,
+    "totalRatings": 7495,
+    "totalReviews": 2913,
     "histogram": {
-      "1": 2013,
-      "2": 254,
-      "3": 339,
-      "4": 646,
-      "5": 4217
+      "1": 2046,
+      "2": 255,
+      "3": 340,
+      "4": 639,
+      "5": 4210
     }
   },
   "reviews": [
+    {
+      "id": "31a18af1-2efb-4959-afeb-2e3e3e920724",
+      "userName": "Richard Šimůnek",
+      "date": "2026-12-10T21:20:31.818Z",
+      "score": 1,
+      "text": "Všechny produkty Vodafonu jdou od deseti k pěti. Vůbec nechápu, co se to s tímto operátorem děje. Dnes mi aplikace Můj Vodafone po spuštění vždy hned spadla. Provedl jsem tedy aktualizaci. To sice pomohlo, aplikace se spustí, ale při pokusu o přihlášení se mi už hodinu dokola na displeji mobilu točí logo Vodafonu a ani za hodinu se mi nepodařilo se do aplikace přihlásit. Jsem ze současné kvality služeb Vodafonu naprosto zděšen!",
+      "text_normalized": "vsechny produkty vodafonu jdou od deseti k peti. vubec nechapu, co se to s timto operatorem deje. dnes mi aplikace muj vodafone po spusteni vzdy hned spadla. provedl jsem tedy aktualizaci. to sice pomohlo, aplikace se spusti, ale pri pokusu o prihlaseni se mi uz hodinu dokola na displeji mobilu toci logo vodafonu a ani za hodinu se mi nepodarilo se do aplikace prihlasit. jsem ze soucasne kvality sluzeb vodafonu naprosto zdesen!",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Zakaznicka_podpora"
+      ],
+      "replyDate": "2026-12-11T06:16:58.894Z",
+      "replyText": "Pěkný den, Richarde,\naplikaci prosím tedy odinstalujte a znovu naistalujte, tím budeme mít jistotu, že máte v telefonu její poslední verzi. Pokud i přesto budete mít potíže, pošlete nám podrobnosti a také screenshoty postupu přihlašování na e-mail aplikace@vodafone.cz. Veronika",
+      "version": "3.23.0"
+    },
+    {
+      "id": "d7030e08-8a72-46f8-9285-c067335c93d4",
+      "userName": "jiří vintr",
+      "date": "2026-12-10T18:50:25.486Z",
+      "score": 1,
+      "text": "Nefunguje",
+      "text_normalized": "nefunguje",
+      "segments": [
+        "Stabilita",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-11T06:16:12.797Z",
+      "replyText": "Pěkný den, Jiří,\naplikaci prosím tedy odinstalujte a znovu naistalujte, tím budeme mít jistotu, že máte v telefonu její poslední verzi. Pokud i přesto budete mít potíže, pošlete nám podrobnosti a také screenshoty postupu přihlašování na e-mail aplikace@vodafone.cz. Veronika",
+      "version": "3.22.0"
+    },
+    {
+      "id": "3184964b-5ff7-413c-aa13-40a1edf658d2",
+      "userName": "Pavel Šulák",
+      "date": "2026-12-10T15:52:18.366Z",
+      "score": 1,
+      "text": "vadi mi ze kdyz si zapomenu vypnout data a sem na wifi tak nic nebezi na wifi ale vse na data takze mi to zezere akorat tak kredit driv mi to automaticky vse slo na wifi",
+      "text_normalized": "vadi mi ze kdyz si zapomenu vypnout data a sem na wifi tak nic nebezi na wifi ale vse na data takze mi to zezere akorat tak kredit driv mi to automaticky vse slo na wifi",
+      "segments": [
+        "UI"
+      ],
+      "replyDate": "2026-12-10T15:55:30.425Z",
+      "replyText": "Hezký den, Pavle,\nchápu vás, pokud je telefon připojený k funkční Wi‑Fi, měl by ji využívat přednostně. Pokud dochází ke spotřebě mobilních dat, bývá příčina často v nastavení telefonu, například v automatickém přepínání na mobilní data při slabém signálu Wi‑Fi. Zuzana",
+      "version": "3.22.1"
+    },
+    {
+      "id": "179f6e7d-6e42-4f40-93aa-e92198890aef",
+      "userName": "David Karase",
+      "date": "2026-12-10T12:24:24.513Z",
+      "score": 4,
+      "text": "OK jen ta cena...",
+      "text_normalized": "ok jen ta cena...",
+      "segments": [
+        "Cena"
+      ],
+      "replyDate": "2026-12-10T13:08:17.319Z",
+      "replyText": "Dobrý den, Davide,\nděkujeme za vaši zpětnou vazbu. Martina",
+      "version": "3.22.1"
+    },
+    {
+      "id": "324bb217-c140-4a7f-b63c-65b3598a0aa4",
+      "userName": "Awe",
+      "date": "2026-12-10T08:39:08.570Z",
+      "score": 1,
+      "text": "Nezažil sem více rozbitou apku. O to horší to je, když veškeré vyúčtováni a služby musím dělat přes tuto apku. neustále odhlašování a hlášky, že se něco nepovedlo je naprosto frustrující. kdybych jim měl platit faktury stejně dobře jako funguje jejich apka, budou čekat nejméné čtvrt roku na zálohu.",
+      "text_normalized": "nezazil sem vice rozbitou apku. o to horsi to je, kdyz veskere vyuctovani a sluzby musim delat pres tuto apku. neustale odhlasovani a hlasky, ze se neco nepovedlo je naprosto frustrujici. kdybych jim mel platit faktury stejne dobre jako funguje jejich apka, budou cekat nejmene ctvrt roku na zalohu.",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-10T08:48:25.976Z",
+      "replyText": "Dobrý den, Awe,\nzkuste prosím aplikaci odinstalovat a znovu stáhnout. Pokud budou i pak potíže přetrvávat, zavolejte nám na 800 77 00 77 nebo napište přes https://tam.je/dotaz, rádi to prověříme na základě konkrétního příkladu. Martina\n",
+      "version": "3.22.1"
+    },
+    {
+      "id": "e9fc89fc-35f2-432e-a346-4b27f2cf17f3",
+      "userName": "miroslav hruška",
+      "date": "2026-12-10T07:17:39.592Z",
+      "score": 1,
+      "text": "Věčně nefunguje",
+      "text_normalized": "vecne nefunguje",
+      "segments": [
+        "Stabilita",
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-10T07:51:19.985Z",
+      "replyText": "Pěkný den, Miroslave,\nmrzí mě, že máte potíže s aplikací 🙁 Pošlete nám prosím k tomu více podrobností včetně screenshotů na e-mail aplikace@vodafone.cz. Veronika",
+      "version": "3.22.1"
+    },
     {
       "id": "bfe36490-b9fe-4f4e-9880-5efed1853eeb",
       "userName": "Pavla Prskavcová",
@@ -40444,8 +40532,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2756,
-    "extractedAt": "2026-12-10T20:40:33.716Z",
+    "totalReviewsExtracted": 2762,
+    "extractedAt": "2026-12-11T21:48:03.869Z",
     "source": "google-play"
   }
 }
