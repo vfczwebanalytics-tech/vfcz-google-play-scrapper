@@ -1,18 +1,34 @@
 {
   "ratings": {
-    "score": 3.628734,
+    "score": 3.6322489,
     "scoreText": "3,6",
-    "totalRatings": 7495,
-    "totalReviews": 2913,
+    "totalRatings": 7504,
+    "totalReviews": 2912,
     "histogram": {
-      "1": 2046,
-      "2": 255,
-      "3": 340,
-      "4": 639,
-      "5": 4210
+      "1": 2037,
+      "2": 254,
+      "3": 349,
+      "4": 646,
+      "5": 4213
     }
   },
   "reviews": [
+    {
+      "id": "dad6037b-9a81-426f-b9de-c5649f924481",
+      "userName": "Michal Blažek",
+      "date": "2026-12-11T08:36:53.244Z",
+      "score": 1,
+      "text": "aplikace mobilního operátora, přes kterou nejde dobít kredit, je celkem zbytečná",
+      "text_normalized": "aplikace mobilniho operatora, pres kterou nejde dobit kredit, je celkem zbytecna",
+      "segments": [
+        "Stabilita",
+        "Zakaznicka_podpora",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-11T09:00:58.667Z",
+      "replyText": "Hezký den, Michale,\nje mi líto, že nejste spokojený 🙁 V aplikaci kredit dobít samozřejmě můžete, více informací najdete na tomto odkazu https://www.vodafone.cz/pece/vyuctovani-platby-kredit/dobijeni-kredit/jak-dobit-kredit/. Zuzana",
+      "version": "3.23.0"
+    },
     {
       "id": "31a18af1-2efb-4959-afeb-2e3e3e920724",
       "userName": "Richard Šimůnek",
@@ -40532,8 +40548,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2762,
-    "extractedAt": "2026-12-11T21:48:03.869Z",
+    "totalReviewsExtracted": 2763,
+    "extractedAt": "2026-12-12T20:30:30.531Z",
     "source": "google-play"
   }
 }
