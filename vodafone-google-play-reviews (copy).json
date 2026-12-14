@@ -1,18 +1,34 @@
 {
   "ratings": {
-    "score": 3.6322489,
+    "score": 3.6284916,
     "scoreText": "3,6",
-    "totalRatings": 7504,
-    "totalReviews": 2912,
+    "totalRatings": 7513,
+    "totalReviews": 2914,
     "histogram": {
-      "1": 2037,
-      "2": 254,
-      "3": 349,
-      "4": 646,
-      "5": 4213
+      "1": 2045,
+      "2": 251,
+      "3": 356,
+      "4": 650,
+      "5": 4207
     }
   },
   "reviews": [
+    {
+      "id": "d0add004-3a47-4ec7-bc2f-b635bf8e9544",
+      "userName": "Tomáš Wohlgemuth",
+      "date": "2026-12-12T07:10:14.876Z",
+      "score": 3,
+      "text": "po aktualizaci nejde platit vyúčtování přes Google pay.",
+      "text_normalized": "po aktualizaci nejde platit vyuctovani pres google pay.",
+      "segments": [
+        "Stabilita",
+        "Platba_a_vyuctovani",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-12T07:26:24.687Z",
+      "replyText": "Pěkný den, Tomáši,\nv tomto ohledu se nic nezměnilo. Aplikaci prosí odinstalujte, telefon vypněte a zapněte a znovu ji nainstalujte. Pokud budou trvat potíže i poté, pošlete nám k tomu víc podrobností a také screenshoty přes https://tam.je/dotaz, necháme to prověřit. Veronika",
+      "version": "3.23.0"
+    },
     {
       "id": "dad6037b-9a81-426f-b9de-c5649f924481",
       "userName": "Michal Blažek",
@@ -40548,8 +40564,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2763,
-    "extractedAt": "2026-12-12T20:30:30.531Z",
+    "totalReviewsExtracted": 2764,
+    "extractedAt": "2026-12-13T19:46:58.678Z",
     "source": "google-play"
   }
 }
