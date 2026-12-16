@@ -1,18 +1,48 @@
 {
   "ratings": {
-    "score": 3.6284916,
+    "score": 3.6297872,
     "scoreText": "3,6",
-    "totalRatings": 7513,
-    "totalReviews": 2914,
+    "totalRatings": 7518,
+    "totalReviews": 2915,
     "histogram": {
-      "1": 2045,
-      "2": 251,
-      "3": 356,
-      "4": 650,
-      "5": 4207
+      "1": 2046,
+      "2": 244,
+      "3": 351,
+      "4": 671,
+      "5": 4200
     }
   },
   "reviews": [
+    {
+      "id": "779e9907-6dd8-4bc6-86cb-0c32e30067d6",
+      "userName": "Vít Kalina",
+      "date": "2026-12-13T16:42:48.327Z",
+      "score": 1,
+      "text": "V aplikaci nelze jít do Happy, tvrdí, že nemám admin práva k vlastnímu účtu, ptám se chatbota, kde je vyžádat, není schopen odpovědět. K čemu tam je? Jedná hvězdička, méně nejde.",
+      "text_normalized": "v aplikaci nelze jit do happy, tvrdi, ze nemam admin prava k vlastnimu uctu, ptam se chatbota, kde je vyzadat, neni schopen odpovedet. k cemu tam je? jedna hvezdicka, mene nejde.",
+      "segments": [
+        "Stabilita",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-14T06:28:46.486Z",
+      "replyText": "Dobrý den, Víte, pro využívání Vodafone Happy potřebujete aktivní službu a administrátorský nebo uživatelský přístup do aplikace Můj Vodafone+. S přístupem plátce službu využívat nelze. Doporučuji tuto stránku: https://www.vodafone.cz/pece/muj-vodafone/prihlasovani-e-mailem/zvyseni-urovne-pristupu/. Viki",
+      "version": "3.23.0"
+    },
+    {
+      "id": "c9fa3c7a-60e7-457d-84c0-98e53e2aeb48",
+      "userName": "Lucie Vondruskova",
+      "date": "2026-12-13T12:49:14.335Z",
+      "score": 1,
+      "text": "tahle aplikace je katastrofa. po každém otevření aplikace se člověk musí přihlašovat, trvá sto let, než se načte (POKAŽDÝ, nezávisle na připojení), naprosto neintuitivní ovládání. zlatej Tmobile.",
+      "text_normalized": "tahle aplikace je katastrofa. po kazdem otevreni aplikace se clovek musi prihlasovat, trva sto let, nez se nacte (pokazdy, nezavisle na pripojeni), naprosto neintuitivni ovladani. zlatej tmobile.",
+      "segments": [
+        "UI",
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-13T13:00:23.634Z",
+      "replyText": "Pěkný den, Lucie,\nzkuste prosím aplikaci odinstalovat, telefon vypnout a zapnout a znovu ji nainstalovat. Tím budeme mít jistotu, že máte v telefonu její poslední verzi. Poté si nastavte biometriku. V případě, že se situace nezmění, napište nám k tomu více podrobností a také screenshoty na e-mail aplikace@vodafone.cz. Veronika",
+      "version": "3.23.0"
+    },
     {
       "id": "d0add004-3a47-4ec7-bc2f-b635bf8e9544",
       "userName": "Tomáš Wohlgemuth",
@@ -40564,8 +40594,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2764,
-    "extractedAt": "2026-12-13T19:46:58.678Z",
+    "totalReviewsExtracted": 2766,
+    "extractedAt": "2026-12-14T22:08:10.097Z",
     "source": "google-play"
   }
 }

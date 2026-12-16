@@ -1,18 +1,48 @@
 {
   "ratings": {
-    "score": 3.6297872,
+    "score": 3.6196582,
     "scoreText": "3,6",
-    "totalRatings": 7518,
-    "totalReviews": 2915,
+    "totalRatings": 7526,
+    "totalReviews": 2917,
     "histogram": {
-      "1": 2046,
-      "2": 244,
-      "3": 351,
-      "4": 671,
-      "5": 4200
+      "1": 2047,
+      "2": 267,
+      "3": 363,
+      "4": 664,
+      "5": 4180
     }
   },
   "reviews": [
+    {
+      "id": "bd3b04b4-33fc-498b-a124-74f327b63c8c",
+      "userName": "Dan Čermák",
+      "date": "2026-12-14T20:31:00.842Z",
+      "score": 1,
+      "text": "nejde se do toho přihlásit 1,je to úplně na hlavu ,ne gapu proc tom neuděláte jednoduchý 1!",
+      "text_normalized": "nejde se do toho prihlasit 1,je to uplne na hlavu ,ne gapu proc tom neudelate jednoduchy 1!",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-15T06:14:55.313Z",
+      "replyText": "Hezký den, Dane,\nje mi líto, že vám aplikace nevyhovuje 🙁 Pokud máte potíže s přihlášením, zkuste aplikaci přeisntalovat a věřím, že to bude v pořádku. Pokud by potíže trvaly, zavolejte nám na linku *77 a kolegové to s vámi prověří. Zuzana",
+      "version": null
+    },
+    {
+      "id": "c5064138-d85d-4c4e-bb37-8ae6e54e67fb",
+      "userName": "Abcdef Abcdef",
+      "date": "2026-12-14T07:17:25.905Z",
+      "score": 2,
+      "text": "opravdu je nutné aby se aplikace po každé aktualizací odhlásila ? hrozně otravné...",
+      "text_normalized": "opravdu je nutne aby se aplikace po kazde aktualizaci odhlasila ? hrozne otravne...",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-14T07:33:04.441Z",
+      "replyText": "Hezký den,\nje mi líto, že s tímto nejste spokojený, a děkuji vám za zpětnou vazbu. Předám ji dále do firmy 🙂 Katka",
+      "version": "3.22.1"
+    },
     {
       "id": "779e9907-6dd8-4bc6-86cb-0c32e30067d6",
       "userName": "Vít Kalina",
@@ -40594,8 +40624,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2766,
-    "extractedAt": "2026-12-14T22:08:10.097Z",
+    "totalReviewsExtracted": 2768,
+    "extractedAt": "2026-12-16T00:57:45.670Z",
     "source": "google-play"
   }
 }
