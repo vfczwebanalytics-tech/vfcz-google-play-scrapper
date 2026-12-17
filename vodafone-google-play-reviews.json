@@ -1,18 +1,36 @@
 {
   "ratings": {
-    "score": 3.6107955,
+    "score": 3.6068375,
     "scoreText": "3,6",
-    "totalRatings": 7528,
-    "totalReviews": 2920,
+    "totalRatings": 7536,
+    "totalReviews": 2921,
     "histogram": {
-      "1": 2063,
-      "2": 267,
-      "3": 362,
-      "4": 672,
-      "5": 4158
+      "1": 2081,
+      "2": 257,
+      "3": 364,
+      "4": 665,
+      "5": 4164
     }
   },
   "reviews": [
+    {
+      "id": "bb00ce7e-dafd-4455-b061-cc2d73305a8a",
+      "userName": "Lukáš Šmahel",
+      "date": "2026-12-15T21:20:46.428Z",
+      "score": 1,
+      "text": "Od poslední aktualizace neustále zlobí přihlášení, zadávání kódů z mobilu většinou neproběhne úspěšně a vyžaduje to znovu zahájit celý přihlašovací proces (který je složitější než do banky, kde má člověk skutečné peníze). Stejně tak nejde pořádně kliknout na platbu vyúčtování, většinou se vůbec nepropíše do údajů pro platební kartu nebo se platba sice chvíli tváří jako provedená, ale nakonec se stejně neprovede. Jediný způsob je stáhnout si do mobilu QR kód a pak ho načíst bankovnictvím.",
+      "text_normalized": "od posledni aktualizace neustale zlobi prihlaseni, zadavani kodu z mobilu vetsinou neprobehne uspesne a vyzaduje to znovu zahajit cely prihlasovaci proces (ktery je slozitejsi nez do banky, kde ma clovek skutecne penize). stejne tak nejde poradne kliknout na platbu vyuctovani, vetsinou se vubec nepropise do udaju pro platebni kartu nebo se platba sice chvili tvari jako provedena, ale nakonec se stejne neprovede. jediny zpusob je stahnout si do mobilu qr kod a pak ho nacist bankovnictvim.",
+      "segments": [
+        "Vykonnost",
+        "Stabilita",
+        "Prihlaseni",
+        "Platba_a_vyuctovani",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-16T06:08:28.460Z",
+      "replyText": "Dobrý den, Lukáši,\nzkuste prosím aplikaci odinstalovat a znovu stáhnout. Pokud budou i pak tyto potíže přetrvávat, zavolejte nám prosím na 800 77 00 77 nebo napište přes https://tam.je/dotaz, rádi to prověříme na základě konkrétního příkladu. Martina\n",
+      "version": "3.23.0"
+    },
     {
       "id": "bd3b04b4-33fc-498b-a124-74f327b63c8c",
       "userName": "Dan Čermák",
@@ -40624,8 +40642,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2768,
-    "extractedAt": "2026-12-16T15:52:05.447Z",
+    "totalReviewsExtracted": 2769,
+    "extractedAt": "2026-12-17T11:30:25.807Z",
     "source": "google-play"
   }
 }
