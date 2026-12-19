@@ -1,18 +1,33 @@
 {
   "ratings": {
-    "score": 3.6068375,
+    "score": 3.5977337,
     "scoreText": "3,6",
-    "totalRatings": 7536,
+    "totalRatings": 7540,
     "totalReviews": 2921,
     "histogram": {
-      "1": 2081,
-      "2": 257,
-      "3": 364,
-      "4": 665,
-      "5": 4164
+      "1": 2103,
+      "2": 255,
+      "3": 362,
+      "4": 662,
+      "5": 4153
     }
   },
   "reviews": [
+    {
+      "id": "3c69c7a3-4192-4e0e-858b-2e090cfdc0c4",
+      "userName": "Monika Bendova",
+      "date": "2026-12-16T21:14:43.105Z",
+      "score": 1,
+      "text": "Není možné se přihlásit do aplikace...zadám email a heslo - poté mi pošle kód na email - zadám ho a přijde mi kód v SMS - zadám kód a nakonec mi to napíše, že telefonní číslo se používá...co to má být? Jasně že ho používám, ale mam pocit, jak kdybych se chtěla přihlásit úplně k jinému účtu. Už mě to dost unavuje...bezpečné přihlášení asi znamená, že se vlastně ani nepřihlásíte 🤦🏻‍♀️",
+      "text_normalized": "neni mozne se prihlasit do aplikace...zadam email a heslo - pote mi posle kod na email - zadam ho a prijde mi kod v sms - zadam kod a nakonec mi to napise, ze telefonni cislo se pouziva...co to ma byt? jasne ze ho pouzivam, ale mam pocit, jak kdybych se chtela prihlasit uplne k jinemu uctu. uz me to dost unavuje...bezpecne prihlaseni asi znamena, ze se vlastne ani neprihlasite 🤦🏻‍♀️",
+      "segments": [
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-17T06:17:49.900Z",
+      "replyText": "Dobrý den, Moniko,\npodle popisu už je telefonní číslo přirazené pod jiné přihlašování, proto vám nejde přidat. Telefonní číslo pro příjem potvrzovacích kódů můžete mít zaregistrované jen k jednomu přihlašovacímu e-mailu. Napište nám prosím na aplikace@vodafone.cz, rádi se na to podíváme. Viki",
+      "version": null
+    },
     {
       "id": "bb00ce7e-dafd-4455-b061-cc2d73305a8a",
       "userName": "Lukáš Šmahel",
@@ -40642,8 +40657,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2769,
-    "extractedAt": "2026-12-17T11:30:25.807Z",
+    "totalReviewsExtracted": 2770,
+    "extractedAt": "2026-12-18T11:01:02.338Z",
     "source": "google-play"
   }
 }
