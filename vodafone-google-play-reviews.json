@@ -1,18 +1,46 @@
 {
   "ratings": {
-    "score": 3.5963433,
+    "score": 3.5910363,
     "scoreText": "3,6",
-    "totalRatings": 7545,
+    "totalRatings": 7548,
     "totalReviews": 2926,
     "histogram": {
-      "1": 2100,
-      "2": 254,
-      "3": 381,
-      "4": 657,
-      "5": 4149
+      "1": 2102,
+      "2": 263,
+      "3": 379,
+      "4": 665,
+      "5": 4132
     }
   },
   "reviews": [
+    {
+      "id": "f42ed532-93bc-4c5b-b2ef-0e64fc20bfb2",
+      "userName": "Erika Gajdosikova",
+      "date": "2026-12-20T19:30:51.790Z",
+      "score": 4,
+      "text": "internet a televize se často zasekavaji.",
+      "text_normalized": "internet a televize se casto zasekavaji.",
+      "segments": [
+        "Vykonnost"
+      ],
+      "replyDate": "2026-12-21T06:13:37.884Z",
+      "replyText": "Pěkný den, Eriko,\ndíky za zpětnou vazbu, i když se netýká aplikace. Spojte se prosím s technickou podporou přes linku 800 77 00 77, kolegové vám pomohu. Veronika",
+      "version": "3.22.1"
+    },
+    {
+      "id": "36a35b25-fb6a-4da1-a7de-e3c230d3d77d",
+      "userName": "Běla Tošovská",
+      "date": "2026-12-20T18:29:40.427Z",
+      "score": 1,
+      "text": "Za dobití kreditu jsem dostala dárek od Vodafone. Vyzvednout lze pouze v této aplikaci. Ta mne ale k němu nepustí, dokud si nevyberu paušál. Nabízí jen jeden za 650 Kč měsíčně. Tomu říkáte dárek???",
+      "text_normalized": "za dobiti kreditu jsem dostala darek od vodafone. vyzvednout lze pouze v teto aplikaci. ta mne ale k nemu nepusti, dokud si nevyberu pausal. nabizi jen jeden za 650 kc mesicne. tomu rikate darek???",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-21T06:12:47.953Z",
+      "replyText": "Pěkný den, Bělo,\ndíky za zpětnou vazbu. Informace k dárku za dobití najdete zde: https://www.vodafone.cz/pece/vyuctovani-platby-kredit/dobijeni-kredit/vodafone-odmeny-za-vernost/. Případně nám napište přes https://tam.je/dotaz podrobnosti. Veronika",
+      "version": "3.23.0"
+    },
     {
       "id": "aacdae25-97d2-4e1b-ad35-7f88918e15de",
       "userName": "Ott Saltek",
@@ -40685,8 +40713,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2772,
-    "extractedAt": "2026-12-21T12:46:09.017Z",
+    "totalReviewsExtracted": 2774,
+    "extractedAt": "2026-12-22T12:29:23.035Z",
     "source": "google-play"
   }
 }
