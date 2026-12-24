@@ -1,18 +1,32 @@
 {
   "ratings": {
-    "score": 3.585774,
+    "score": 3.5702128,
     "scoreText": "3,6",
-    "totalRatings": 7551,
-    "totalReviews": 2928,
+    "totalRatings": 7554,
+    "totalReviews": 2929,
     "histogram": {
-      "1": 2115,
-      "2": 262,
-      "3": 378,
-      "4": 663,
-      "5": 4127
+      "1": 2142,
+      "2": 267,
+      "3": 374,
+      "4": 674,
+      "5": 4092
     }
   },
   "reviews": [
+    {
+      "id": "110e5e9c-3865-4581-8a82-8f29ea6e4cba",
+      "userName": "Dana Svobodová",
+      "date": "2026-12-23T09:39:37.484Z",
+      "score": 1,
+      "text": "Nejsem spokojená s Vodafone.",
+      "text_normalized": "nejsem spokojena s vodafone.",
+      "segments": [
+        "Spokojenost"
+      ],
+      "replyDate": "2026-12-23T10:12:08.199Z",
+      "replyText": "Pěkný den, Dano,\nje mi líto, pokud nejste spokojená 🙁 Rádi se s vámi na vše podíváme konkrétněji, když nám napíšete podrobnosti přes https://tam.je/dotaz. V případě, že budete mít zpětnou vazbu k aplikaci Můj Vodafone+, budeme za ni rádi. Lucie",
+      "version": "3.21.1"
+    },
     {
       "id": "f42ed532-93bc-4c5b-b2ef-0e64fc20bfb2",
       "userName": "Erika Gajdosikova",
@@ -40713,8 +40727,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2774,
-    "extractedAt": "2026-12-23T12:03:14.638Z",
+    "totalReviewsExtracted": 2775,
+    "extractedAt": "2026-12-24T12:12:37.426Z",
     "source": "google-play"
   }
 }
