@@ -1,18 +1,65 @@
 {
   "ratings": {
-    "score": 3.5770862,
+    "score": 3.5665722,
     "scoreText": "3,6",
-    "totalRatings": 7570,
-    "totalReviews": 2936,
+    "totalRatings": 7576,
+    "totalReviews": 2937,
     "histogram": {
-      "1": 2129,
-      "2": 267,
-      "3": 374,
-      "4": 695,
-      "5": 4099
+      "1": 2156,
+      "2": 278,
+      "3": 354,
+      "4": 686,
+      "5": 4098
     }
   },
   "reviews": [
+    {
+      "id": "ff01ad3b-2831-4726-a4bf-c612ac1831e2",
+      "userName": "David Goldmann",
+      "date": "2026-12-27T09:32:28.870Z",
+      "score": 1,
+      "text": "Aby, jste mohli, otevřít nabídky od partnerů Vodafone, musíte mít zapnutou polohu! Chcete si, nechat změřit rychlost dat, musíte mít zapnutou polohu! Prý z důvodu bezpečnosti, dvojfázové přihlášení do profilu! Další a další sjednocení, aby to bylo, co nejvíce provázáno s vaší osobou! V aplikaci najít přehledný výpis, téměř nemožné! Hlavně mít zapnutou polohu! Více méně k 💩💩💩, bohužel.",
+      "text_normalized": "aby, jste mohli, otevrit nabidky od partneru vodafone, musite mit zapnutou polohu! chcete si, nechat zmerit rychlost dat, musite mit zapnutou polohu! pry z duvodu bezpecnosti, dvojfazove prihlaseni do profilu! dalsi a dalsi sjednoceni, aby to bylo, co nejvice provazano s vasi osobou! v aplikaci najit prehledny vypis, temer nemozne! hlavne mit zapnutou polohu! vice mene k 💩💩💩, bohuzel.",
+      "segments": [
+        "Vykonnost",
+        "UI",
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-27T09:58:21.102Z",
+      "replyText": "Pěkný den, Davide,\nděkujeme za zpětnou vazbu. Mrzí mě, že aplikace nesplňuje vaše očekávání :( Každá zpětná vazba je pro nás důležitá a pomáhá nám hledat prostor pro zlepšení. Lucie\n",
+      "version": "3.23.0"
+    },
+    {
+      "id": "12b1020a-7bf0-4050-bf0b-414ed851c54b",
+      "userName": "Jiří Brachtel",
+      "date": "2026-12-26T23:41:22.800Z",
+      "score": 1,
+      "text": "Nejde přihlášení. Aplikace je nepřehledná, příšerné UX. Jak aktivovat zrychlení internetu bez tohoto zmetku? Prosím o vyjádření",
+      "text_normalized": "nejde prihlaseni. aplikace je neprehledna, priserne ux. jak aktivovat zrychleni internetu bez tohoto zmetku? prosim o vyjadreni",
+      "segments": [
+        "UI",
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ],
+      "replyDate": "2026-12-27T07:30:39.625Z",
+      "replyText": "Dobrý den, Jiří,\nje mi líto, že máte potíže s přihlášením🙁 S potížemi u aplikace vám rádi pomůžeme, když nám napíšete podrobnosti přes https://tam.je/dotaz. Zrychlení pak můžete zapnout i ve webové samoobsluze podle návodu na https://www.vodafone.cz/pece/tarify-sluzby/red-tarify/zrychleni-na-maximum/. Lucie",
+      "version": "3.23.0"
+    },
+    {
+      "id": "9b6e988b-3429-45f0-864d-f3b1481481a2",
+      "userName": "Dana H.",
+      "date": "2026-12-26T19:33:46.100Z",
+      "score": 1,
+      "text": "přepnu se z aplikace na potvrzovací kód z SMS a aplikace mě vždy mezitím odhlásí a pořád dokola, nepoužitelné!",
+      "text_normalized": "prepnu se z aplikace na potvrzovaci kod z sms a aplikace me vzdy mezitim odhlasi a porad dokola, nepouzitelne!",
+      "segments": [
+        "Prihlaseni"
+      ],
+      "replyDate": "2026-12-27T07:25:38.157Z",
+      "replyText": "Dobrý den, Dano,\nto by se dít nemělo 🙁 Zkuste prosím aplikaci přeinstalovat. Pokud by to nepomohlo, napište nám prosím podrobnosti přes https://tam.je/dotaz, abychom to mohli řešit konkrétněji. Lucie",
+      "version": "3.23.0"
+    },
     {
       "id": "0cf6ae49-0364-4bd6-9169-0f8a2c84a7c0",
       "userName": "vladislav Kalina",
@@ -40784,8 +40831,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2779,
-    "extractedAt": "2026-12-27T11:39:14.880Z",
+    "totalReviewsExtracted": 2782,
+    "extractedAt": "2026-12-28T13:59:05.562Z",
     "source": "google-play"
   }
 }
