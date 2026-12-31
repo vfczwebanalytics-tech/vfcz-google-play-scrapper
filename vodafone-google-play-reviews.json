@@ -1,18 +1,46 @@
 {
   "ratings": {
-    "score": 3.5538244,
+    "score": 3.561972,
     "scoreText": "3,6",
-    "totalRatings": 7582,
-    "totalReviews": 2940,
+    "totalRatings": 7587,
+    "totalReviews": 2941,
     "histogram": {
-      "1": 2190,
-      "2": 268,
-      "3": 354,
-      "4": 686,
-      "5": 4080
+      "1": 2179,
+      "2": 266,
+      "3": 351,
+      "4": 683,
+      "5": 4102
     }
   },
   "reviews": [
+    {
+      "id": "fa4f3d15-978b-411f-8302-6b51558b7b19",
+      "userName": "Josef Vybíral",
+      "date": "2026-12-30T10:31:12.799Z",
+      "score": 5,
+      "text": "ok",
+      "text_normalized": "ok",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-30T10:43:33.784Z",
+      "replyText": "Hezký den, Josefe,\nděkujeme za kladné hodnocení, jsme rádi, že se vám aplikace líbí 🙂 Zuzana",
+      "version": null
+    },
+    {
+      "id": "e6ab154e-3a66-4d39-82c3-845d2ba01ea1",
+      "userName": "Tetiana Jozekova",
+      "date": "2026-12-29T17:17:56.147Z",
+      "score": 5,
+      "text": "👍👍👍👍",
+      "text_normalized": "👍👍👍👍",
+      "segments": [
+        "Ine"
+      ],
+      "replyDate": "2026-12-29T17:46:18.543Z",
+      "replyText": "Dobrý den, Tetiano,\nděkujeme za vaše hodnocení 🙂 Martina",
+      "version": "3.23.0"
+    },
     {
       "id": "44002455-f0e3-4223-a905-738c496a745f",
       "userName": "Que3no 0",
@@ -40861,8 +40889,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 2784,
-    "extractedAt": "2026-12-30T12:38:12.720Z",
+    "totalReviewsExtracted": 2786,
+    "extractedAt": "2026-12-31T12:55:27.790Z",
     "source": "google-play"
   }
 }
